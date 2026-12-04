@@ -73,7 +73,7 @@ p\le 1,\qquad p\le\frac{e_q}{o_q}\quad\text{whenever }o_q>0.
 
 To bound the ratios, use the unnormalized convolutions $`\bar e_q=(B_{\mathrm e}*v)_q`$ and $`\bar o_q=(B_{\mathrm o}*v)_q`$. Their difference is $`2^{-k}(\Delta^k v)_q`$. For even $`k`$, the derivative $`f_k^{(k)}`$ tends to $`k!`$ from inside the interval at both ends. It vanishes outside, so any region where it is negative is confined to some fixed interval $`[a,\pi-a]`$ with $`a>0`$ depending on $`k`$.
 
-If $`\bar e_q-\bar o_q<0`$, the integration interval in the finite-difference formula must intersect $`[a,\pi-a]`$. When $`kh<a/2`$, all samples used by the convolution then lie in $`[a/2,\pi-a/2]`$. In particular, the odd convolution is bounded below by a positive constant that depends only on $`k`$. The finite-difference bound gives $`\bar e_q/\bar o_q\ge 1-C'_kh^k`$ in these sectors. In all other sectors with $`\bar o_q>0`$, the ratio is at least one. This proves that the exact-return construction achieves failure $`O_k(N^{-k})`$. The Fourier lower bound gives the matching order.
+If $`\bar e_q-\bar o_q<0`$, the integration interval in the finite-difference formula must intersect $`[a,\pi-a]`$. When $`kh\lt a/2`$, all samples used by the convolution then lie in $`[a/2,\pi-a/2]`$. In particular, the odd convolution is bounded below by a positive constant that depends only on $`k`$. The finite-difference bound gives $`\bar e_q/\bar o_q\ge 1-C'_kh^k`$ in these sectors. In all other sectors with $`\bar o_q>0`$, the ratio is at least one. This proves that the exact-return construction achieves failure $`O_k(N^{-k})`$. The Fourier lower bound gives the matching order.
 
 ## The penalty for an odd number of signals
 

@@ -6,7 +6,7 @@ Start with one pure reference on charges $`0,\ldots,L-2`$ for $`L\ge3`$. On ever
 
 ## Exact law for a conclusive record
 
-Index the $`L-1`$ rungs by $`j=1,\ldots,L-1`$, so rung $`j`$ has charge $`j-1`$. Use $`\theta=\pi/L`$, $`p=\cos\theta`$ and $`w_j=\sin(j\theta)/\sum_{i=1}^{L-1}\sin(i\theta)`$. The original reference has components $`c_j=\sqrt{w_j}`$ in the frame of its original orientation. Let $`D=\operatorname{diag}(c_j)`$, $`W=\operatorname{diag}(w_j)`$ and $`V=\operatorname{diag}(e^{\mathrm{i}j\delta})`$. Define $`A`$ as the path adjacency matrix with each nearest-neighbor entry equal to $`1/(2p)`$, and set
+Index the $`L-1`$ rungs by $`j=1,\ldots,L-1`$, so rung $`j`$ has charge $`j-1`$. Use $`\theta=\pi/L`$, $`p=\cos\theta`$ and $`w_j=\sin(j\theta)/\sum_{i=1}^{L-1}\sin(i\theta)`$. The original reference has components $`c_j=\sqrt{w_j}`$ in the frame of its original orientation. Let $`D=\mathrm{diag}(c_j)`$, $`W=\mathrm{diag}(w_j)`$ and $`V=\mathrm{diag}(e^{\mathrm{i}j\delta})`$. Define $`A`$ as the path adjacency matrix with each nearest-neighbor entry equal to $`1/(2p)`$, and set
 
 ```math
 B_+=\frac{I+A}{2},\qquad B_-=\frac{A-I}{2}.
@@ -98,6 +98,6 @@ The first wrong report after $`a`$ correct reports and before any abstention has
 
 The last step uses the [one-use probability](phase-mismatch.md#size-and-alignment-scales), which is $`O_\alpha((\log L)/L^4)`$. Hence the probability of $`m`$ conclusive reports has the same positive limit as $`P_{m,0}`$. Conditioned on $`m`$ conclusive reports, the chance of any wrong label tends to zero. If the reported labels are ignored after this conditioning, the retained reference differs from the all-correct conditional state by at most the conditional probability of a wrong sequence in trace distance. The same nonzero limiting disturbance therefore applies to the reference received when the experimenter conditions only on conclusive reports.
 
-For example, at $`L=512`$, $`\alpha=3`$ and $`m=\operatorname{round}(0.2L^2)`$, the all-correct probability is approximately $`0.281883`$ and its conditional trace distance is approximately $`0.481082`$. This is the return and yield for the specified sine-weight receiver, repeated two-copy signal batches and a persistent offset. It leaves open optimization over receiver designs, adaptive realignment and different offset processes.
+For example, at $`L=512`$, $`\alpha=3`$ and $`m=\mathrm{round}(0.2L^2)`$, the all-correct probability is approximately $`0.281883`$ and its conditional trace distance is approximately $`0.481082`$. This is the return and yield for the specified sine-weight receiver, repeated two-copy signal batches and a persistent offset. It leaves open optimization over receiver designs, adaptive realignment and different offset processes.
 
 [Verification](../verification/README.md) · [Related work](../references/RELATED_WORK.md#repeated-use-and-limits)
