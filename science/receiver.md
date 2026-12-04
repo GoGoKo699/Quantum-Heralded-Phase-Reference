@@ -66,4 +66,6 @@ Let $`A`$ be half the adjacency matrix of the path on $`0,\ldots,N`$. Its positi
 
 For example, the two-level reference uses equal weights and returns exactly with probability $`1/2`$. With three levels the weights are proportional to $`(1,\sqrt{2},1)`$ and success is $`1/\sqrt{2}`$. For large $`N`$ the per-attempt failure is $`\pi^2/[2(N+2)^2]+O(N^{-4})`$.
 
+Feeding the actual output of this receiver into the next attempt gives the [repeated-use law](repeated-use.md), including a fixed offset from the original orientation.
+
 [Model](model.md) · [Parity law](parity-law.md) · [Finite verification](../verification/README.md)
