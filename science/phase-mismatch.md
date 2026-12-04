@@ -118,7 +118,7 @@ M=\tan^2\theta
 
 For the asymptotic estimate, subtract $`1/x+1/(\pi-x)`$ from $`\csc x`$. The residual is bounded on $`(0,\pi)`$, so the discrete sum is $`(2L/\pi)\log L+O(L)`$. At $`N=1`$, $`M=1`$ and the common offset changes the sign distribution while the abort probability stays constant.
 
-For small common offset, the wrong-label probability is $`O(\delta^4+M\delta^2)`$ and the disturbance on the correct-label branch is $`O(\sqrt M\,|\delta|)`$. The ideal abort probability is $`1-p\sim \pi^2/(2L^2)`$ and mismatch adds $`p(1-M)\sin^2\delta/2`$. In particular, a sufficiently small offset of order $`L^{-1}`$ preserves the $`L^{-2}`$ abort scaling, while the wrong-label probability and correct-label disturbance are respectively $`O((\log L)/L^4)`$ and $`O(\sqrt{\log L}/L^2)`$. These are guarantees for the calibrated receiver on an individual batch. The formulas track the reference on both conclusive branches, including wrong-label branches.
+For small common offset, the wrong-label probability is $`O(\delta^4+M\delta^2)`$ and the disturbance on the correct-label branch is $`O(\sqrt M\,|\delta|)`$. The ideal abort probability is $`1-p\sim \pi^2/(2L^2)`$ and mismatch adds $`p(1-M)\sin^2\delta/2`$. In particular, a sufficiently small offset of order $`L^{-1}`$ preserves the $`L^{-2}`$ abort scaling, while the wrong-label probability and correct-label disturbance are respectively $`O((\log L)/L^4)`$ and $`O(\sqrt{\log L}/L^2)`$. These are guarantees for the calibrated receiver on an individual batch. The formulas track the reference on both conclusive branches, including wrong-label branches. The [repeated-use law](repeated-use.md) composes the actual conclusive operations when the same offset persists.
 
 ## A profile with reduced disturbance
 

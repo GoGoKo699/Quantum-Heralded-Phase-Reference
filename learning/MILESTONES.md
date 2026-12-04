@@ -321,25 +321,25 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 
 **Central question.** What does exact return buy across repeated attempts?
 
-**Understanding target.** For fresh aligned batches and a common success probability, explain why the chance of reaching a chosen number of conclusive labels before abstention is the corresponding power of that probability.
+**Understanding target.** Derive the power law for aligned batches. Then compose the two conclusive operations at a constant offset and use their shared sine basis to find the probability and return fidelity of a prescribed record.
 
 **Dependencies.** [M11](#m11-exact-return-and-conditional-reuse), [M17](#m17-completing-the-instrument), [M25](#m25-the-parity-law-in-one-comparison)
 
-**Conceptual connection.** The pure reference is available after every conclusive run. Each fresh signal batch is charged and a sequence can terminate on the first abstention.
+**Conceptual connection.** Exact alignment makes a correct report leave the reference in its initial state. At nonzero offset the next attempt receives the changed ladder, and the probability of a record follows from the norm of the composite operation. Every fresh pair is charged, and an abstention ends the run.
 
-**Sources.** [Model](../science/model.md) · [Anchor bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
+**Sources.** [Model](../science/model.md) · [Conclusive record](../science/repeated-use.md#exact-law-for-a-conclusive-record) · [Anchor bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
 ### M27 Relative phase mismatch
 
 **Central question.** What fails if the reference and signals no longer share an exact phase?
 
-**Understanding target.** Separate an unknown common rotation from an unknown signal-only offset. Use the mismatch analysis to distinguish a wrong label, abstention, and disturbance conditioned on a reported label. Understand how the squared-sine probability profile trades some ideal success for lower sensitivity.
+**Understanding target.** Separate an unknown common rotation from an unknown signal-only offset. Use the mismatch analysis to distinguish a wrong label, abstention, and disturbance conditioned on a reported label. Compare the one-use squared-sine design with the quadratic-time diffusion of the reused sine-weight reference at fixed scaled offset.
 
 **Dependencies.** [M01](#m01-one-shared-unknown-phase), [M05](#m05-joint-phase-averaging), [M16](#m16-a-conclusive-branch-that-realizes-the-program), [M26](#m26-a-sequence-of-successful-labels)
 
-**Conceptual connection.** The exact theorem uses a sharp preparation promise. A mismatch analysis tests that promise by changing the state family in a controlled way.
+**Conceptual connection.** The first-wrong probability can vanish while the returned state changes by a finite distance. Conditioning on conclusive reports measures yield, while comparison with the original vector measures disturbance.
 
-**Sources.** [Phase mismatch](../science/phase-mismatch.md)
+**Sources.** [Phase mismatch](../science/phase-mismatch.md) · [Diffusive reuse](../science/repeated-use.md#diffusion-on-the-quadratic-reuse-scale)
 
 ### M28 Which results come from which source?
 
@@ -357,7 +357,7 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 
 **Central question.** What can a numerical reconstruction establish?
 
-**Understanding target.** Read the verification route as a check of finite examples, program optima at selected fixed profiles, and finite operators. Locate the analytic steps needed for universality and asymptotic claims.
+**Understanding target.** Read the verification route as a check of finite examples, program optima at selected fixed profiles, and finite operators. Compare the composed finite Kraus operators with the sine-mode law. Locate the uniform bound at the endpoint rungs needed for the continuum limit.
 
 **Dependencies.** [M17](#m17-completing-the-instrument), [M20](#m20-the-two-copy-equality-construction), [M25](#m25-the-parity-law-in-one-comparison), [M27](#m27-relative-phase-mismatch)
 
@@ -369,10 +369,10 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 
 **Central question.** How can a finite phase reference reveal a sign without being altered on success?
 
-**Understanding target.** Reconstruct the argument from shared phase through sector discrimination, coherent charge displacement, and exact conclusive return. Explain the two-copy success optimum, the odd-copy penalty, and what changes when exact alignment or return is relaxed.
+**Understanding target.** Reconstruct the argument from shared phase through sector discrimination, coherent charge displacement, and exact conclusive return. Explain the two-copy success optimum, the odd-copy penalty, and how a small persistent alignment error can affect the state over a quadratic number of successful attempts.
 
 **Dependencies.** [M12](#m12-the-complete-receiver-contract), [M20](#m20-the-two-copy-equality-construction), [M21](#m21-the-reusable-receiver-versus-disposable-readout), [M25](#m25-the-parity-law-in-one-comparison), [M26](#m26-a-sequence-of-successful-labels), [M27](#m27-relative-phase-mismatch), [M29](#m29-finite-checks-and-proof-scope)
 
 **Conceptual connection.** The story connects an explicit receiver with its converse, the accounting for fresh coherent signals, and the limits of what can be inferred under different promises.
 
-**Sources.** [Model](../science/model.md) · [Receiver](../science/receiver.md) · [Parity law](../science/parity-law.md) · [Phase mismatch](../science/phase-mismatch.md)
+**Sources.** [Model](../science/model.md) · [Receiver](../science/receiver.md) · [Parity law](../science/parity-law.md) · [Phase mismatch](../science/phase-mismatch.md) · [Repeated use](../science/repeated-use.md)

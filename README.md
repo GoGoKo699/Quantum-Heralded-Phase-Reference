@@ -2,6 +2,8 @@
 
 **Can a finite quantum phase reference read a signal and come back intact?** A charge-conserving receiver can read the binary phase of two identical qubits without ever reporting a wrong label. Whenever it reports a label, it returns the original reference in exactly the same phase-oriented state.
 
+Exact return assumes that the signals and the reference share a phase. Under a persistent offset of order $`L^{-1}`$ on a ladder of $`L-1`$ levels, the same receiver can give order $`L^2`$ consecutive labels with positive probability and vanishing risk of any wrong label. The retained reference still has a nonzero limiting disturbance. The [repeated-use law](science/repeated-use.md) gives the exact probability and return fidelity of each conclusive sequence.
+
 The receiver uses a pure ladder reference on charges $`0,\ldots,N`$ and signal copies with the same unknown common phase. It can abstain. The phase reference may be consumed on an abstention.
 
 | Input batch | Best performance with exact return |
@@ -22,6 +24,7 @@ The exact-return constraint makes copy parity matter. Three copies halve the lea
 | How does the receiver work, and why is its two-copy probability optimal? | [Finite receiver and charge-transfer program](science/receiver.md) |
 | Why do odd batches pay a penalty? | [Copy parity and the disposable reference comparison](science/parity-law.md) |
 | What happens if the source and reference phases do not quite match? | [Phase mismatch and reference design](science/phase-mismatch.md) |
+| What happens across many attempts with the same offset? | [Exact conclusive records and diffusive reuse](science/repeated-use.md) |
 | How does this connect to existing measurements and reference frames? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 
 ## Learn the project
@@ -30,7 +33,7 @@ The educational anchor is **Stephen D. Bartlett, Terry Rudolph, and Robert W. Sp
 
 ## Reproduce the finite checks
 
-Run the commands in [Verification](verification/README.md) to reconstruct the receiver, solve finite linear programs and compare the phase mismatch formulas with direct state calculations.
+Run the commands in [Verification](verification/README.md) to reconstruct the receiver, solve finite linear programs and check single-batch mismatch and repeated conclusive records against direct state calculations.
 
 ## Purpose and contact
 

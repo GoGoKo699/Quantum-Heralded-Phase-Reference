@@ -38,4 +38,6 @@ The [receiver construction](receiver.md) gives the complete finite program for a
 
 Feed a fresh phase-aligned batch after each conclusive result. With the symmetric receiver and fixed per-batch success probability $`p`$, at least $`m`$ correct labels are produced before the first abstention with probability $`p^m`$. The mean number of correct labels before that first abstention is $`p/(1-p)`$. Each attempt consumes $`k`$ new signal qubits, including the last attempt. The failure law therefore characterizes the lifetime of one supplied reference with this reuse rule. Preparing a reference, keeping the phases aligned, implementing the coherent blocks and recovering a reference after an abstention are separate costs. A run with a uniformly random common phase is described by averaging the pointwise results over that phase.
 
+With a fixed nonzero signal-only offset, the reused reference changes after a conclusive report. The [repeated-use analysis](repeated-use.md) follows that state through each attempt for the fixed two-copy sine-weight instrument, with two new qubits charged per attempt and the same stopping rule.
+
 [Receiver](receiver.md) · [Parity law](parity-law.md) · [Related work](../references/RELATED_WORK.md)
