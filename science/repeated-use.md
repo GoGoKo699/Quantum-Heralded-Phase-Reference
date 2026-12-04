@@ -40,7 +40,7 @@ The eigenvectors are $`\sin(kj\theta)`$ for $`1\le k\le L-1`$. The eigenvalues o
 
 ## Diffusion on the quadratic reuse scale
 
-Let $`\delta=\alpha/L`$ for fixed real $`\alpha`$, and take integers $`m=m(L)`$ with $`m/L^2\to\tau`$, where $`0<\tau<\infty`$. Define the weight $`\mu(x)=(\pi/2)\sin(\pi x)`$ on $`0<x<1`$ and the Dirichlet sine coefficients
+Let $`\delta=\alpha/L`$ for fixed real $`\alpha`$, and take integers $`m=m(L)`$ with $`m/L^2\to\tau`$, where $`0<\tau<\infty`$. Define the weight $`\mu(x)=(\pi/2)\sin(\pi x)`$ on $`0\lt x\lt 1`$ and the Dirichlet sine coefficients
 
 ```math
 b_k=2\int_0^1 \sin(k\pi y)\sin(\pi y)e^{-\mathrm{i}\alpha y}\,dy .
