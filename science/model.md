@@ -34,6 +34,10 @@ We maximize $`\min(p_+,p_-)`$. Covariance makes each probability independent of 
 
 The [receiver construction](receiver.md) gives the complete finite program for a fixed profile and the optimizing two-copy measurement. The [parity law](parity-law.md) compares exact return with the same measurement when its reference may be discarded. The latter allows failure $`\Theta_k(N^{-k})`$ for either parity. The [phase mismatch analysis](phase-mismatch.md) separates false labels, abstention and return error when the alignment promise is imperfect.
 
+## Equal signal count and charge span
+
+A different limit sets $`k=N=n`$. Under the same aligned input and return rules, the [joint growth theorem](diagonal-return.md) places optimal return and disposable abstention within a constant factor. The fixed-copy estimates above allow constants that depend on $`k`$ and cannot be substituted into this limit. The [four-copy case](four-copy.md) illustrates why the reference weights must be optimized separately.
+
 ## Repeated use
 
 Feed a fresh phase-aligned batch after each conclusive result. With the symmetric receiver and fixed per-batch success probability $`p`$, at least $`m`$ correct labels are produced before the first abstention with probability $`p^m`$. The mean number of correct labels before that first abstention is $`p/(1-p)`$. Each attempt consumes $`k`$ new signal qubits, including the last attempt. The failure law therefore characterizes the lifetime of one supplied reference with this reuse rule. Preparing a reference, keeping the phases aligned, implementing the coherent blocks and recovering a reference after an abstention are separate costs. A run with a uniformly random common phase is described by averaging the pointwise results over that phase.

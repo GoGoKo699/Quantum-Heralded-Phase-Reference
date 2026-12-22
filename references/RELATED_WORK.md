@@ -18,4 +18,10 @@ The reference is a physical part of the input. Its exact return is required on e
 
 The educational anchor, [Bartlett, Rudolph and Spekkens, “Reference frames, superselection rules, and quantum information”](https://doi.org/10.1103/RevModPhys.79.555), provides the operational interpretation of the shared unknown phase and of measurements with finite references. The project's [bridge](../learning/BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md) identifies the relevant sections.
 
+## Equal signal count and charge span
+
+[Finite Phase Reference Tradeoff](https://github.com/GoGoKo699/Finite-Phase-Reference-Tradeoff/blob/3624b673802fb48caae5c626af6a715a19183f8c/science/diagonal.md) obtains the disposable optimum from a finite grid, bounds it below for every profile and supplies an explicit family of token weights. Its fixed-span asymptotics address a different limit. The [return proof](../science/diagonal-return.md) uses the [zeros and coefficient estimates](../science/token-polynomial.md) for that family to enforce one physical transfer law across all charges. The [four-copy converse](../science/four-copy.md) instead optimizes weights and transfers jointly and allows asymmetric choices.
+
+The [pure-catalyst result of van Luijk, Werner and Wilming](https://arxiv.org/pdf/2301.09877) concerns unconditional return. Here each conclusive sign must restore the original pure reference, and abstention may consume it.
+
 [Bibliography](references.bib) · [Model](../science/model.md)

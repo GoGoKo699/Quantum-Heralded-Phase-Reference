@@ -10,7 +10,7 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 | Background and preliminaries | [M07](#m07-signal-parity-within-one-sector)–[M12](#m12-the-complete-receiver-contract) | Unambiguous readout, conditional states, and the receiver contract |
 | Narrative and innovation | [M13](#m13-the-sector-success-budget)–[M17](#m17-completing-the-instrument) | Sector bounds, conclusive branches, and instrument completeness |
 | Narrative and innovation | [M18](#m18-one-copy-versus-two)–[M20](#m20-the-two-copy-equality-construction) | Smallest example and exact two-copy optimum |
-| Narrative and innovation | [M21](#m21-the-reusable-receiver-versus-disposable-readout)–[M25](#m25-the-parity-law-in-one-comparison) | Matched disposable and parity-dependent return laws |
+| Narrative and innovation | [M21](#m21-the-reusable-receiver-versus-disposable-readout)–[M25](#m25-the-parity-law-in-one-comparison) | Disposable readout, parity and equal growth |
 | Narrative and innovation | [M26](#m26-a-sequence-of-successful-labels)–[M30](#m30-the-complete-scientific-story) | Repeat use, mismatch, attribution, and synthesis |
 
 ## Background and preliminaries
@@ -307,15 +307,15 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 
 ### M25 The parity law in one comparison
 
-**Central question.** How do the fixed-copy regimes fit into one scaling law?
+**Central question.** How does the copy-parity penalty depend on what grows?
 
-**Understanding target.** At fixed copy count and increasing ladder width, combine the even construction and odd converse with the strategy that ignores the last odd copy. Identify the best guaranteed exponent as the largest even integer no greater than the supplied copy count, for counts of at least two.
+**Understanding target.** At fixed copy count and increasing ladder width, combine the even construction and odd converse with the strategy that ignores the last odd copy. Then set $`k=N=n`$. Explain why the failure polynomial must be divisible by the token polynomial and how the quotient determines the allowed success shifts.
 
 **Dependencies.** [M20](#m20-the-two-copy-equality-construction), [M22](#m22-finite-differences-and-the-disposable-exponent), [M23](#m23-an-even-copy-receiver-with-high-success), [M24](#m24-the-odd-copy-obstruction)
 
-**Conceptual connection.** The exact-return cost appears as a lost power of ladder width at odd copy counts. Finite-size constants can still benefit from an extra copy.
+**Conceptual connection.** An odd fixed copy count costs a power of ladder width. At equal growth, both parities admit return within a bounded factor of the disposable optimum. A bound on the quotient coefficients is essential for the proposed instrument to exist.
 
-**Sources.** [Parity law](../science/parity-law.md) · [Verification](../verification/README.md)
+**Sources.** [Parity law](../science/parity-law.md) · [Equal growth](../science/diagonal-return.md) · [Token estimates](../science/token-polynomial.md)
 
 ### M26 A sequence of successful labels
 
@@ -355,24 +355,24 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 
 ### M29 Finite checks and proof scope
 
-**Central question.** What can a numerical reconstruction establish?
+**Central question.** How can a finite example certify a global optimum?
 
-**Understanding target.** Read the verification route as a check of finite examples, program optima at selected fixed profiles, and finite operators. Compare the composed finite Kraus operators with the sine-mode law. Locate the uniform bound at the endpoint rungs needed for the continuum limit.
+**Understanding target.** At four copies and span four, test the symmetric and asymmetric witnesses. Explain why the fixed-profile linear program cannot certify joint optimality, then trace how the three polynomial sign tests cover every possible shift imbalance. Distinguish these exact tests from numerical checks of repeated Kraus operators.
 
 **Dependencies.** [M17](#m17-completing-the-instrument), [M20](#m20-the-two-copy-equality-construction), [M25](#m25-the-parity-law-in-one-comparison), [M27](#m27-relative-phase-mismatch)
 
 **Conceptual connection.** The proofs explain the cutoff and copy regimes. The finite checks help verify that the implementing matrices and computed examples follow those definitions.
 
-**Sources.** [Verification](../verification/README.md) · [Receiver](../science/receiver.md) · [Parity law](../science/parity-law.md)
+**Sources.** [Verification](../verification/README.md) · [Receiver](../science/receiver.md) · [Four-copy converse](../science/four-copy.md) · [Repeated use](../science/repeated-use.md)
 
 ### M30 The complete scientific story
 
 **Central question.** How can a finite phase reference reveal a sign without being altered on success?
 
-**Understanding target.** Reconstruct the argument from shared phase through sector discrimination, coherent charge displacement, and exact conclusive return. Explain the two-copy success optimum, the odd-copy penalty, and how a small persistent alignment error can affect the state over a quadratic number of successful attempts.
+**Understanding target.** Reconstruct the argument from shared phase through sector discrimination, coherent charge displacement, and exact conclusive return. Explain the two-copy success optimum, the fixed-copy parity penalty, the bounded cost at equal growth and how a small persistent alignment error can affect the state over a quadratic number of successful attempts.
 
 **Dependencies.** [M12](#m12-the-complete-receiver-contract), [M20](#m20-the-two-copy-equality-construction), [M21](#m21-the-reusable-receiver-versus-disposable-readout), [M25](#m25-the-parity-law-in-one-comparison), [M26](#m26-a-sequence-of-successful-labels), [M27](#m27-relative-phase-mismatch), [M29](#m29-finite-checks-and-proof-scope)
 
 **Conceptual connection.** The story connects an explicit receiver with its converse, the accounting for fresh coherent signals, and the limits of what can be inferred under different promises.
 
-**Sources.** [Model](../science/model.md) · [Receiver](../science/receiver.md) · [Parity law](../science/parity-law.md) · [Phase mismatch](../science/phase-mismatch.md) · [Repeated use](../science/repeated-use.md)
+**Sources.** [Model](../science/model.md) · [Receiver](../science/receiver.md) · [Parity law](../science/parity-law.md) · [Phase mismatch](../science/phase-mismatch.md) · [Repeated use](../science/repeated-use.md) · [Equal growth](../science/diagonal-return.md)

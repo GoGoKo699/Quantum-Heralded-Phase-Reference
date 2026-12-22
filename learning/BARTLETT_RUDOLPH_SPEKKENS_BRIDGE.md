@@ -48,6 +48,12 @@ With two signals there is just one possible displacement. The resulting inequali
 
 The endpoint concerns exact return on conclusive runs. The apparatus consumes a fresh batch of phase-aligned signals per attempt, includes abstention in its accounting, and may lose the reference on abstention. Unknown relative phase offset changes the hypotheses themselves. For two copies, changing the reference probabilities from a sine to its square increases ideal abstention but reduces the sensitivity of the returned state to a small relative offset. [Phase mismatch](../science/phase-mismatch.md) · [30-milestone map](MILESTONES.md)
 
+## Turn a coherent shift into a polynomial
+
+Keep the relative measurement from Section VI.A.2 of the review. For any fixed successful shift, the output populations must reproduce the entire original ladder. Multiplying the token polynomial by a shift polynomial collects those translated copies. What remains after success must therefore be divisible by the token polynomial. The [equal-growth construction](../science/diagonal-return.md) enforces this condition at the roots of the token polynomial, then checks that every proposed shift mass is nonnegative.
+
+Try the [four-copy example](../science/four-copy.md) first. Compare the failure with the disposable token held fixed to the failure after adjusting the token. The receiver's ability to restore the reference depends on how its whole distribution fits into the available charge sectors.
+
 ## Keep the returned state in the calculation
 
 Suppose the signal has a small offset from the original reference, and keep that offset fixed on later attempts. Use the same instrument as in the aligned example. Multiply the actual reference vector by the operator for the reported label, and keep its squared norm as the probability of the accumulated record. The two label operators reduce, by the same change of coordinates, to the sum and difference of the identity and a path adjacency matrix. Their shared sine modes let you propagate each record without assuming that the reference is restored after each step.
