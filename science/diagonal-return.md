@@ -39,7 +39,7 @@ It suffices to construct a real polynomial $`R`$ of degree at most $`2n`$ meetin
 
 ```math
 \begin{aligned}
-[z^j]R &\ge |d_j|,\qquad R(1)\le(\rho+o(1))A,\\
+|d_j|&\le [z^j]R,\qquad R(1)\le(\rho+o(1))A,\\
 W&\mid R,\qquad H=R/W,\\
 H_0&=H_n=1,\qquad H_\ell\le\binom n\ell .
 \end{aligned}
