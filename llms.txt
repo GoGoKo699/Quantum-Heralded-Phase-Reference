@@ -7,6 +7,9 @@
 - [Model and reuse](science/model.md): input promise, U(1) covariance, exact branch contract, resource accounting and lifetime.
 - [Receiver](science/receiver.md): charge-sector parity vectors, exact fixed-profile linear program, Kraus realization and optimal two-copy reference.
 - [Parity law](science/parity-law.md): fixed-copy exponents, sine-power reference construction, odd-copy converse and disposable benchmark.
+- [Equal growth](science/diagonal-return.md) proves a constant-factor return bound when copy count equals span, using [token polynomial estimates](science/token-polynomial.md).
+- [Four copies and span four](science/four-copy.md) gives a global certificate including unequal shifts and gapped references.
+
 - [Phase mismatch](science/phase-mismatch.md): zero-error interval obstruction, off-model response, squared-sine design and two-copy return distance.
 - [Repeated use](science/repeated-use.md): exact Kraus sequence and return-fidelity law, weighted Dirichlet heat limit, and first-wrong bound with one unrefreshed sine-weight ladder.
 - [Related work](references/RELATED_WORK.md): imported symmetry and discrimination tools, and comparisons with earlier reference-frame tasks.
