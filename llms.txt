@@ -12,6 +12,8 @@
 
 - [Phase mismatch](science/phase-mismatch.md): zero-error interval obstruction, off-model response, squared-sine design and two-copy return distance.
 - [Repeated use](science/repeated-use.md): exact Kraus sequence and return-fidelity law, weighted Dirichlet heat limit, and first-wrong bound with one unrefreshed sine-weight ladder.
+- [Immediate labels and terminal return](science/terminal-return.md) gives the three-copy charge filter, two-sign optima and the link to the long-word span theorem.
+
 - [Related work](references/RELATED_WORK.md): imported symmetry and discrimination tools, and comparisons with earlier reference-frame tasks.
 
 ## Learn and verify

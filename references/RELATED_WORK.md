@@ -25,3 +25,7 @@ The educational anchor, [Bartlett, Rudolph and Spekkens, “Reference frames, su
 The [pure-catalyst result of van Luijk, Werner and Wilming](https://arxiv.org/pdf/2301.09877) concerns unconditional return. Here each conclusive sign must restore the original pure reference, and abstention may consume it.
 
 [Bibliography](references.bib) · [Model](../science/model.md)
+
+## Immediate decisions with delayed return
+
+[Streaming Phase Reference Readout](https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout/blob/54807b6bb264d87707c65d8783f15dda3bcf00a4/science/finite-width.md) supplies the pure-history reduction and the charge-window accounting. Its single-copy guess rule allows errors. The [three-copy test](../science/terminal-return.md) instead annihilates the opposite input at every live history. Combining that filter with the streaming splits permits a terminal token that need not be available after each prefix.

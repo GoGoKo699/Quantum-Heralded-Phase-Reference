@@ -329,6 +329,8 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 
 **Sources.** [Model](../science/model.md) · [Conclusive record](../science/repeated-use.md#exact-law-for-a-conclusive-record) · [Anchor bridge](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE.md)
 
+**Two return times.** Derive the first budget (1,3,1)/8 in the [three-copy experiment](../science/terminal-return.md). Account for the factor of two in each edge flow. Explain why a second charged register changes the meaning of returning the first token, and why the terminal rule can support long words.
+
 ### M27 Relative phase mismatch
 
 **Central question.** What fails if the reference and signals no longer share an exact phase?
@@ -376,3 +378,5 @@ The [bridge to Bartlett, Rudolph, and Spekkens](BARTLETT_RUDOLPH_SPEKKENS_BRIDGE
 **Conceptual connection.** The story connects an explicit receiver with its converse, the accounting for fresh coherent signals, and the limits of what can be inferred under different promises.
 
 **Sources.** [Model](../science/model.md) · [Receiver](../science/receiver.md) · [Parity law](../science/parity-law.md) · [Phase mismatch](../science/phase-mismatch.md) · [Repeated use](../science/repeated-use.md) · [Equal growth](../science/diagonal-return.md)
+
+**Extension.** Use the [terminal-return theorem](../science/terminal-return.md) to contrast the exponential cost of restoring the sole token after each sign with the cube-root span law. Specify exactly which outputs must be pure at each deadline.
