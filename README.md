@@ -26,6 +26,12 @@ For $`k=N=n`$, requiring exact return costs at most a bounded factor in abstenti
 
 For [four copies on five levels](science/four-copy.md), reusing the disposable optimizer costs $`4/39`$ in failure probability. The best return profile lowers it to $`0.06367065409\ldots`$. Its symmetry follows from a converse that allows unequal shifts and missing levels.
 
+## Returning the token at the end of a word
+
+Suppose each independent sign comes in three copies and must be read immediately without error. With one balanced two-level token, the probability of reading two signs is **1/4** if only the restored token carries phase between rounds. Allow the token to change until the end and this rises to **5/16** on two levels or **7/16** on three.
+
+The [terminal-return analysis](science/terminal-return.md) gives the exact charge budget for each sign and the final pairing rule. [Streaming Phase Reference Readout](https://github.com/GoGoKo699/Streaming-Phase-Reference-Readout) shows how to split that budget as the word grows. A charge span of order $`n^{1/3}`$ is necessary and sufficient to keep the chance of a complete word and exact return bounded away from zero.
+
 ## Repeated use with imperfect alignment
 
 Exact return assumes that the signals and the reference share a phase. Under a persistent offset of order $`L^{-1}`$ on a ladder of $`L-1`$ levels, the same receiver can give order $`L^2`$ consecutive labels with positive probability and vanishing risk of any wrong label. The retained reference still has a nonzero limiting disturbance. The [repeated-use law](science/repeated-use.md) gives the exact probability and return fidelity of each conclusive sequence.
